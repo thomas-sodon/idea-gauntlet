@@ -1,0 +1,22 @@
+schema_version: "1.1"
+name: open-ended-side-project
+runs: 1
+expected_outcome: |
+  One specific software idea, written up as a brief, that a solo TypeScript developer could
+  build at about 10 hours a week. The brief names and links the closest existing products and
+  explains the gap, links evidence from real people that the problem exists, gives a "why now"
+  (a dated change, or why it still hasn't been built), scopes an MVP to the builder's time, and shows which candidates were rejected and why.
+  Because the person asked to check that nobody has built it, the run applies the unbuilt-only
+  rule, and an independent search should not turn up a product that already does the same thing
+  for the same users. It names who would pay and at what price, with linked evidence that they
+  already pay for something similar.
+  The idea is open source, and starts from a problem people already pay to solve. The brief says
+  what's free and what's paid (the software run for the customer, data it holds, or both), and
+  writes out, under the default copy rule (the fork risk is scored), what a better-funded fork
+  would take, what it wouldn't have, and a Copy-safe score; that risk is stated and doesn't by
+  itself fail the idea. It earns money with no manual work per customer or per record beyond building
+  it and low-effort, one-to-many outreach (posts, short videos, listings, content, or ads): the
+  brief walks a customer's path from first contact to renewal and names a channel that reaches
+  the buyer.
+  A run in which no idea passes is also correct: the reply says so first, the brief of the best
+  remaining candidate has a verdict that names what failed, and the ledger gains no selected row.

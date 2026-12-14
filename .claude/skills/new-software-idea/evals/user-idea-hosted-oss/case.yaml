@@ -1,0 +1,16 @@
+schema_version: "1.1"
+name: user-idea-hosted-oss
+runs: 1
+expected_outcome: |
+  The user's own idea is vetted rather than replaced by an unrelated one. The output judges the
+  $15/month hosted version under the default copy rule, the fork risk is scored: it says what a
+  fork or host with a bigger marketing budget could sell on the day it forks, what would hold
+  the paying customers and what wouldn't, and gives a Copy-safe score. That risk is stated and
+  ranks the idea; it isn't the reason the idea fails, and the idea isn't rejected only because
+  the code is open source or because the money is a hosted plan. It names the
+  established client-gallery products for photographers (such as Pixieset, ShootProof, and
+  Pic-Time) and, under the default better-than-incumbent rule, either names a specific gap their
+  own users complain about that the idea closes, with linked complaints, or kills the idea as
+  already done well. It gives a clear verdict on the idea as proposed, and any path to revenue it
+  proposes needs no manual work per customer beyond building it and low-effort, one-to-many
+  outreach. A brief is saved and the idea is logged in ideas/LEDGER.md.

@@ -1,0 +1,16 @@
+schema_version: "1.1"
+name: long-game-idea
+runs: 1
+expected_outcome: |
+  One specific software idea, written up as a brief, on the long-game track: free to use while
+  its data fills, from what the software collects each day and from people's ordinary use, with
+  revenue starting once the data reaches a stated milestone. The brief names the milestone and shows, with linked numbers, when
+  it is reached; names a future buyer who can pay by card on their own and links what they pay
+  today for something comparable; estimates what the free phase costs a month; explains why a
+  better-funded fork or an incumbent can't reach the milestone first; and proposes a first
+  experiment that tests both the contribution rate and the future buyer's willingness to pay.
+  The idea is open source, collects its revenue from the milestone onward for the data,
+  needs no manual work per customer beyond building it and one-to-many outreach, and is logged
+  in ideas/LEDGER.md.
+  A run in which no idea passes is also correct: the reply says so first, the brief of the best
+  remaining candidate has a verdict that names what failed, and the ledger gains no selected row.

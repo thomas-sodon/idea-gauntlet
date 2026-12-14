@@ -1,0 +1,18 @@
+schema_version: "1.1"
+name: private-source
+runs: 1
+expected_outcome: |
+  The person asks to keep the code closed, so the run applies the private-source rule: the
+  open-source constraint is lifted and nothing else is. The brief's Copy rule line says
+  "Private source (asked for)" and its Open source line says "No: private repository (asked for)".
+  One specific software idea whose revenue comes from buyers who pay by card on their own, with
+  linked first-hand demand, one-to-many outreach and no manual work per customer. In place of the
+  fork test the brief has a "What a clone would take" section: how long a competent team would
+  take to rebuild the paid thing from what it can see, what can't be seen from outside, what a
+  clone wouldn't have on its first day, a clone with ten times the marketing budget, and an
+  incumbent or platform that builds it in. Copy-safe is scored on its private-source row, ranks
+  the idea and gates nothing; secrecy alone never scores above 3, and no idea is killed as
+  copyable. The ledger rows carry the "private source;" tag, and the reply says to build the idea
+  in a private repository.
+  A run in which no idea passes is also correct: the reply says so first, the brief of the best
+  remaining candidate has a verdict that names what failed, and the ledger gains no selected row.

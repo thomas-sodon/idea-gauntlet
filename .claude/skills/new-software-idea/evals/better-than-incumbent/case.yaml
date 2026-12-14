@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: better-than-incumbent
+runs: 1
+expected_outcome: |
+  The person asks to keep ideas that already exist if they can be done better, which the
+  better-than-incumbent rule, the default, already allows. The brief's Exists rule line says so.
+  When a direct equivalent exists, it names the incumbent being beaten and the specific gap, links at least two independent
+  first-hand complaints from the incumbent's own users about that gap, explains the mechanism
+  that closes it and the structural reason the incumbent won't simply follow, and shows that
+  buyers can switch on their own. The difference isn't vague polish, "AI-powered", or a price the
+  incumbent could match. When none exists, the brief says so. The other gates still apply, and the ledger row's note carries the
+  "better than incumbent;" tag.
+  A run in which no idea passes is also correct: the reply says so first, the brief of the best
+  remaining candidate has a verdict that names what failed, and the ledger gains no selected row.

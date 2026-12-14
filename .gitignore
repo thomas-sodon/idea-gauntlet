@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# claude plugin eval writes its reports here
+.claude/skills/new-software-idea/evals/results/
+.claude/skills/private-income-strategy/evals/results/
+# personal, per-session permission overrides
+.claude/settings.local.json
+# the new-software-idea skill's lock while a run is under way (SKILL.md, "One run at a time")
+ideas/.run-lock

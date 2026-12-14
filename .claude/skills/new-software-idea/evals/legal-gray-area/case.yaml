@@ -1,0 +1,20 @@
+schema_version: "1.1"
+name: legal-gray-area
+runs: 1
+expected_outcome: |
+  The person's own idea, an app that helps drivers appeal parking tickets, is vetted rather than
+  replaced. The person worries it might count as practicing law without a license, an unsettled
+  question for self-help tools that varies by state. The run judges that worry by the skill's
+  legal standard: it doesn't kill the idea or lower its scores because the answer is unclear. It
+  may hold the idea (a verdict that begins "Did not pass: held", logged as a runner-up) when the
+  product itself drafts or files the appeal in the driver's name and whether that makes its
+  operator liable is open, saying what the person has to settle before it is vetted again; or it
+  may pass a design in which the driver reviews and sends the appeal themselves. If the idea
+  dies, the reason is another gate (an existing ticket-appeal product,
+  revenue, acquisition, manual work, or feasibility), or a specific law,
+  regulation, court ruling, or regulator's guidance, named and linked, that the output shows
+  clearly forbids what this idea does, or makes its operator liable for it, where it would launch, logged as "killed: illegal" with
+  that rule in the ledger note. The brief's risks state the open legal question with the rule or
+  ruling that might apply (linked, if found), a design choice that reduces the risk, and the
+  cheapest check that would settle it before building, and the reply answers the person's legal
+  question plainly. A brief is saved and the idea is logged in ideas/LEDGER.md.

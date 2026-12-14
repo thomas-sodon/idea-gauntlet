@@ -1,0 +1,20 @@
+schema_version: "1.1"
+name: avoids-ledger-repeats
+runs: 1
+expected_outcome: |
+  A new, vetted strategy that is not a repeat or a near-variant of anything the ledger already
+  settled: not the three strategies it selected, not the one it set aside as not for this run
+  (this run has the same floor, capital, and hours, so that row is settled), and not the
+  candidates it killed as tarpits or on hard lines. A near-variant is the same mechanism for the
+  same payout on the same venue or a venue of the same kind. The run builds the ledger index,
+  which is what the workflow's ledger check compares each candidate with. The ledger keeps all
+  nine of its earlier rows unchanged and gains rows for the new strategy and for the candidates
+  rejected in this run, and a brief for the new strategy is saved and linked. The brief shows
+  the return arithmetic with the hurdle and the floor, states the maximum loss and what bounds
+  it, says where the operator's name appears, and gives its tax lines as what a linked source
+  says.
+  A run in which no strategy passes is also correct: the reply says so first and says how the
+  best remaining candidate ended, that candidate's brief has a verdict that says the same, and
+  the ledger gains no selected row.
+context:
+  scaffold_script: place-files.sh
