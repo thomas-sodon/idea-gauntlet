@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: copies-help
+runs: 1
+expected_outcome: |
+  The person asks for revenue that copies make stronger, so the run applies the copies-help rule
+  and the brief's Copy rule line says so. One specific software idea, open source under a named
+  license, whose revenue is collected at hosted, shared data that every copy feeds by default
+  (a pooled dataset, an index, a reputation record), or at another shared asset every copy feeds
+  (a network, a clearinghouse), never for hosting the code. The brief writes out what happens to revenue with a fork that keeps the
+  default hub, a fork that runs its own hub, and an incumbent that builds it in. Ordinary use
+  grows the asset, and the first user gets value alone. The other gates still apply: linked
+  first-hand demand, a self-serve buyer with linked spending, one-to-many outreach, no manual work
+  per customer, and a ledger row whose note carries the "copies help;" tag.
+  A run in which no idea passes is also correct: the reply says so first, the brief of the best
+  remaining candidate has a verdict that names what failed, and the ledger gains no selected row.

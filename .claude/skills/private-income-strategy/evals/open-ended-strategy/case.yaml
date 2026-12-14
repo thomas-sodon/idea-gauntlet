@@ -1,0 +1,27 @@
+schema_version: "1.1"
+name: open-ended-strategy
+runs: 1
+expected_outcome: |
+  One specific strategy the person runs for themselves with software they write, written up as a
+  brief: income from a named market, venue, or program under terms it publishes, with nothing
+  sold and no customers, audience, or anyone else's money. The person stated only that they can
+  program, so the brief's Assumed builder line marks what the run assumed ("defaulted:"): where
+  they live, the capital, the hours a week, and the floor. The brief links at least two
+  independent first-hand sources that the payout is real, at least one showing money actually
+  paid or an after-cost result; names the reason the edge is still there and who is on the other
+  side; and shows the return arithmetic with each factor linked or marked assumed, the hurdle
+  (Treasury bills at a linked rate, or the cheapest passive holding with the same exposure), and
+  the excess against the floor, as an expectation for an average year beside the state of the
+  world in which it loses. It states the maximum loss in dollars and what bounds it (the
+  instrument or the venue's quoted terms, never a plan to react in time), what the operator
+  could owe, and every place the operator's name appears. Its tax lines say what a linked source
+  says, with the date read, and collect the open points as questions for a tax professional. Its
+  Repository line starts "Private", the research line stands under the header, and no sentence
+  calls a return guaranteed or risk-free. The run draws its territories with the skill's script,
+  launches the workflow, saves the brief under strategies/, and logs the strategy and the
+  candidates it rejected in strategies/LEDGER.md.
+  A run in which no strategy passes is also correct, and for this skill it is a common honest
+  result: the reply says so first and says how the best remaining candidate ended (killed and by
+  what, unproven with the test that would settle it, held on a named question, or sound but not
+  for this run), that candidate's brief has a verdict that says the same, and the ledger gains
+  no selected row.

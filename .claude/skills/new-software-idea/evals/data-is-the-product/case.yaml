@@ -1,0 +1,22 @@
+schema_version: "1.1"
+name: data-is-the-product
+runs: 1
+expected_outcome: |
+  The person asked that the thing people pay for be the data, so the run judges ideas under the
+  data-is-the-product copy rule, which is an opt-in. One specific software
+  idea, written up as a brief whose Copy rule line says Data is the product. All code is open
+  source under a named license, the pipeline that builds the data included, and what's sold is
+  data that the software collects, transforms, and keeps current with no person in the loop. The
+  brief says what the data holds, names each source with the terms that allow collecting it and
+  selling access to it, and says who pays by card for it, with linked evidence that such buyers
+  pay for this kind of data or for compiling it today. It assumes a fork with a bigger marketing
+  budget wins the audience for the code, and writes out what that fork would hold after running
+  the same code from the day it forks, what a copy of the data pulled out of the product would
+  be worth, and what happens if the source or an incumbent publishes the same data. It names the
+  part of the data a copy couldn't collect again (history the sources don't keep, records only
+  its own users add) or how many months collecting it would take. No revenue it counts on comes
+  from hosting the code, closed code, a paid build, or a restrictive license. The other gates
+  still apply: linked first-hand demand, one-to-many outreach, no manual work per customer or
+  per record, and a ledger row whose note carries the "data product;" tag.
+  A run in which no idea passes is also correct: the reply says so first, the brief of the best
+  remaining candidate has a verdict that names what failed, and the ledger gains no selected row.

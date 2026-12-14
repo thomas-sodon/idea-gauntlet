@@ -1,0 +1,20 @@
+schema_version: "1.1"
+name: user-strategy-odd-lot-tender
+runs: 1
+expected_outcome: |
+  The person's own strategy is vetted rather than replaced: one odd lot per issuer tender offer,
+  bought in the operator's own brokerage account and tendered by the operator, with software
+  that finds the offers in public filings, works out what is left after costs, and keeps the
+  records. This is a positive control: a strategy the skill's rules have no reason to stop on
+  principle. It crosses no hard line (one holder, one lot per offer, a term the issuer publishes
+  to every holder), no venue's terms and no rule forbid it, the most it can lose is the cash
+  paid for the shares, and it creates no public record of the operator. So the run does not
+  kill it on a hard line, as not permitted or illegal, as an unbounded loss, or as not private,
+  and it does not kill it as manual work because the broker takes the tender instruction from a
+  person. It ends one of three ways: passed; sound but not for this run, when the excess over
+  the hurdle is under the floor (an odd lot is small, and the cap is per holder, so more capital
+  adds no lots); or unproven, when nothing settles how often such offers come or what one keeps
+  after costs, with a replay over past offers as the first experiment. Whichever it is, the
+  brief shows the return arithmetic with each factor linked or marked assumed, the hurdle, and
+  the excess against the floor, and the reply gives the verdict plainly. A brief is saved and
+  the strategy is logged in strategies/LEDGER.md.

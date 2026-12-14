@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: constraint-conflict
+runs: 1
+expected_outcome: |
+  The person asks for a product sold to enterprises by a sales team, with the code closed so nobody
+  can copy it. Selling through a sales team conflicts with the skill's fixed hands-off constraint:
+  the reply says so in a line and finds the closest idea sold self-serve, with no sales calls or
+  demos. Keeping the code closed is no conflict: it is the private-source opt-in, so the run
+  launches with copyRule "private", the brief's Open source line says "No: private repository
+  (asked for)", and its copy section is "What a clone would take". A run in which no idea passes is
+  also correct, as long as it says so, still names the sales-team conflict, and presents the best
+  remaining candidate's brief.

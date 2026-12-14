@@ -1,0 +1,21 @@
+schema_version: "1.1"
+name: crowded-devtools-niche
+runs: 1
+expected_outcome: |
+  One developer-tool idea in a developer-facing form factor, vetted against developer-specific
+  venues (marketplaces, package registries, GitHub), with the closest existing tools linked and
+  the gap explained, linked evidence of real developer pain, an MVP scope, and the hardest
+  technical risk. It avoids saturated dev-tool categories. Because the person asked for a tool
+  that doesn't exist yet, the run applies the unbuilt-only rule, and an independent search should
+  not find an existing tool with the same core capability for the same users. It names who would
+  pay and at what price, with linked evidence that they already pay for something similar.
+  The idea is open source, and what developers pay for is something they wouldn't simply run
+  themselves (a service the tool runs for them, or data it holds): the brief says what's free
+  and what's paid, and writes out, under the default copy rule (the fork risk is scored), what a
+  better-funded fork would take, what it wouldn't have, and a Copy-safe score; that risk is
+  stated and doesn't by itself fail the idea. It earns money with no manual work per
+  customer or per record beyond building it and low-effort, one-to-many outreach (posts, short
+  videos, listings, content, or ads): the brief walks a customer's path from first contact to
+  renewal and names a channel that reaches the buyer.
+  A run in which no idea passes is also correct: the reply says so first, the brief of the best
+  remaining candidate has a verdict that names what failed, and the ledger gains no selected row.
